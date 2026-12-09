@@ -1194,6 +1194,7 @@ A collection of design assets, interface libraries, and tools for web developmen
 | [CloudConvert](<https://cloudconvert.com/image-converter>) | Online image conversion with support for a wide range of formats. |
 | [CompressFly](https://compressfly.com/convert-image) | Batch-convert folders of JPG, PNG, WebP, AVIF, HEIC, and RAW images locally with no uploads. |
 | [Convertio](<https://convertio.co/image-converter/>) | Convert JPG, PNG, WebP, TIFF, and other image formats online. |
+| [CutReady](https://cutready.site/layered-svg-converter) | Trace raster artwork into color-layered SVG locally in the browser; optional hosted AI cleanup is paid. |
 | [HiCompress](<https://hicompress.com/convert>) | Batch-convert PNG, WebP, HEIC, and RAW images to JPG. |
 | [iLoveIMG](<https://www.iloveimg.com/convert-to-jpg>) | Batch-convert PNG, GIF, WebP, HEIC, and RAW images to JPG. |
 | [ImgDiet](<https://www.imgdiet.com/convert>) | Convert images in batches, including HEIC, AVIF, TIFF, and RAW formats. |
