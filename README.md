@@ -1014,6 +1014,7 @@ A collection of design assets, interface libraries, and tools for web developmen
 | [Wireframe.cc](<https://wireframe.cc/>) | Create simple interface wireframes in the browser. |
 | [Fotor](<https://www.fotor.com/>) | Photo editing, graphic design, and image-composition tools. |
 | [Pixlr](<https://pixlr.com/>) | Photo editing, graphic design, and image-composition tools. |
+| [PixelArtHive](<https://pixelarthive.com/>) | Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally. |
 | [Animoto Video Maker](<https://animoto.com/online-video-maker>) | Create videos from images, clips, and presentation elements. |
 | [RemoveBG](<https://www.remove.bg/>) | Remove backgrounds from uploaded images. |
 | [Photo Creator](<https://photos.icons8.com/creator>) | Compose images using people, objects, and background assets. |
